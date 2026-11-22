@@ -13,8 +13,8 @@
   "xthread"
  ],
  "note_x": "Sur X, la vidéo et le thread du même sujet sont dans deux colonnes.",
- "maj": "2026-11-17",
- "releve_le": "2026-11-17T11:10:09.275Z",
+ "maj": "2026-11-22",
+ "releve_le": "2026-11-22T13:49:58.322Z",
  "note": "",
  "nonReleve": [],
  "comptes": [
@@ -28,9 +28,59 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-21T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703867315196136726",
+     "vues": 71,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 10,
+     "sujet": "Oméga-3"
+    },
+    {
+     "date": "2026-11-20T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704735730630741270",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 20,
+     "sujet": "Alcool modéré"
+    },
+    {
+     "date": "2026-11-19T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703865482293562646",
+     "vues": 90,
+     "jaime": 10,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 6,
+     "sujet": "Sommeil court et glycémie"
+    },
+    {
+     "date": "2026-11-18T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704734689503890710",
+     "vues": 82,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 19,
+     "sujet": "Vinaigre et glycémie"
+    },
+    {
+     "date": "2026-11-17T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703865259215490327",
+     "vues": 99,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 5,
+     "sujet": "Le muscle, un organe"
+    },
+    {
      "date": "2026-11-16T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7704734047020272918",
-     "vues": 96,
+     "vues": 97,
      "jaime": 2,
      "commentaires": 0,
      "partages": 0,
@@ -40,7 +90,7 @@
     {
      "date": "2026-11-15T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7704735725119376662",
-     "vues": 93,
+     "vues": 95,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -60,7 +110,7 @@
     {
      "date": "2026-11-13T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7704734043748764950",
-     "vues": 85,
+     "vues": 87,
      "jaime": 4,
      "commentaires": 0,
      "partages": 0,
@@ -70,7 +120,7 @@
     {
      "date": "2026-11-12T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7703867163249052950",
-     "vues": 89,
+     "vues": 90,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -80,7 +130,7 @@
     {
      "date": "2026-11-11T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7704734066783980822",
-     "vues": 86,
+     "vues": 87,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -140,7 +190,7 @@
     {
      "date": "2026-11-05T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7703862733531335958",
-     "vues": 81,
+     "vues": 82,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -149,9 +199,9 @@
     }
    ],
    "totaux": {
-    "publications": 12,
-    "vues": 1026,
-    "jaime": 28,
+    "publications": 17,
+    "vues": 1376,
+    "jaime": 45,
     "commentaires": 0,
     "partages": 0
    }
@@ -165,6 +215,56 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-21T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877221735255318",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 10,
+     "sujet": "Omega-3"
+    },
+    {
+     "date": "2026-11-20T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704756982967831810",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 20,
+     "sujet": "Moderate drinking"
+    },
+    {
+     "date": "2026-11-19T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877023554374914",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 6,
+     "sujet": "Short sleep and blood sugar"
+    },
+    {
+     "date": "2026-11-18T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704756485594696982",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 19,
+     "sujet": "Vinegar and blood sugar"
+    },
+    {
+     "date": "2026-11-17T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703876826333973782",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 5,
+     "sujet": "Muscle is an organ"
+    },
     {
      "date": "2026-11-16T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@luminavitae.health/video/7704755971624652054",
@@ -277,7 +377,7 @@
     }
    ],
    "totaux": {
-    "publications": 11,
+    "publications": 16,
     "vues": 0,
     "jaime": 0,
     "commentaires": 0,
@@ -294,9 +394,59 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-21T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1538775378079879",
+     "vues": 228,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 10,
+     "sujet": "Oméga-3"
+    },
+    {
+     "date": "2026-11-20T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1815584979694818",
+     "vues": 225,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 20,
+     "sujet": "Alcool modéré"
+    },
+    {
+     "date": "2026-11-19T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1682497773514569",
+     "vues": 236,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 6,
+     "sujet": "Sommeil court et glycémie"
+    },
+    {
+     "date": "2026-11-18T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/2077559869629700",
+     "vues": 1,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 19,
+     "sujet": "Vinaigre et glycémie"
+    },
+    {
+     "date": "2026-11-17T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/29060840513539156",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 5,
+     "sujet": "Le muscle, un organe"
+    },
+    {
      "date": "2026-11-16T18:30:00.000Z",
      "lien": "https://www.facebook.com/reel/1419171086958247",
-     "vues": 230,
+     "vues": 231,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -415,8 +565,8 @@
     }
    ],
    "totaux": {
-    "publications": 12,
-    "vues": 1789,
+    "publications": 17,
+    "vues": 2480,
     "jaime": 2,
     "commentaires": 0,
     "partages": 0
@@ -431,6 +581,56 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-21T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1772132904248315",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 10,
+     "sujet": "Omega-3"
+    },
+    {
+     "date": "2026-11-20T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/2369497253591402",
+     "vues": 46,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 20,
+     "sujet": "Moderate drinking"
+    },
+    {
+     "date": "2026-11-19T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/2314043579392858",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 6,
+     "sujet": "Short sleep and blood sugar"
+    },
+    {
+     "date": "2026-11-18T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1795927844789044",
+     "vues": 195,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 19,
+     "sujet": "Vinegar and blood sugar"
+    },
+    {
+     "date": "2026-11-17T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1216244624721744",
+     "vues": 200,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 5,
+     "sujet": "Muscle is an organ"
+    },
     {
      "date": "2026-11-16T18:30:00.000Z",
      "lien": "https://www.facebook.com/reel/1657630379188153",
@@ -516,8 +716,8 @@
      "lien": "https://www.facebook.com/reel/2103407973625530/",
      "vues": 321,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 1,
      "sujet": "10,000 steps"
     },
@@ -526,8 +726,8 @@
      "lien": "https://www.facebook.com/reel/1953586652283954/",
      "vues": 2,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 13,
      "sujet": "VO2max and longevity"
     },
@@ -536,8 +736,8 @@
      "lien": "https://www.facebook.com/reel/2485714275256253/",
      "vues": 3,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 12,
      "sujet": "Grip strength"
     },
@@ -546,15 +746,15 @@
      "lien": "https://www.facebook.com/reel/2224056648488695/",
      "vues": 208,
      "jaime": 1,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 2,
      "sujet": "Walking after meals"
     }
    ],
    "totaux": {
-    "publications": 12,
-    "vues": 845,
+    "publications": 17,
+    "vues": 1286,
     "jaime": 1,
     "commentaires": 0,
     "partages": 0
@@ -566,9 +766,59 @@
    "langue": "fr",
    "nom": "@lumierevitale.sante",
    "lien": "https://www.instagram.com/lumierevitale.sante/",
-   "abonnes": 3,
+   "abonnes": 5,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-21T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgA4RlrBw9z/",
+     "vues": 113,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 10,
+     "sujet": "Oméga-3"
+    },
+    {
+     "date": "2026-11-20T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df-TbBblbIE/",
+     "vues": 95,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 20,
+     "sujet": "Alcool modéré"
+    },
+    {
+     "date": "2026-11-19T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df7uowaBOg7/",
+     "vues": 197,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 6,
+     "sujet": "Sommeil court et glycémie"
+    },
+    {
+     "date": "2026-11-18T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df5J20nhZ6i/",
+     "vues": 197,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 19,
+     "sujet": "Vinaigre et glycémie"
+    },
+    {
+     "date": "2026-11-17T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df2lBFOBaQm/",
+     "vues": 189,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 5,
+     "sujet": "Le muscle, un organe"
+    },
     {
      "date": "2026-11-16T18:30:00Z",
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df0ARVxQ6dc/",
@@ -672,7 +922,7 @@
     {
      "date": "2026-11-06T18:30:00Z",
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/DfaQUwJDTWB/",
-     "vues": 111,
+     "vues": 112,
      "jaime": 0,
      "commentaires": 0,
      "partages": null,
@@ -691,9 +941,9 @@
     }
    ],
    "totaux": {
-    "publications": 12,
-    "vues": 2036,
-    "jaime": 8,
+    "publications": 17,
+    "vues": 2828,
+    "jaime": 11,
     "commentaires": 0,
     "partages": 0
    }
@@ -707,6 +957,56 @@
    "abonnes": 1,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-21T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgA4LudHGjV/",
+     "vues": 71,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 10,
+     "sujet": "Omega-3"
+    },
+    {
+     "date": "2026-11-20T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df-TfRDE6_x/",
+     "vues": 90,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 20,
+     "sujet": "Moderate drinking"
+    },
+    {
+     "date": "2026-11-19T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df7us4_ii-T/",
+     "vues": 120,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 6,
+     "sujet": "Short sleep and blood sugar"
+    },
+    {
+     "date": "2026-11-18T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df5J4GnHw4J/",
+     "vues": 108,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 19,
+     "sujet": "Vinegar and blood sugar"
+    },
+    {
+     "date": "2026-11-17T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df2lF_gExLG/",
+     "vues": 115,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 5,
+     "sujet": "Muscle is an organ"
+    },
     {
      "date": "2026-11-16T18:30:00Z",
      "lien": "https://www.instagram.com/luminavitae.health/reel/Df0AUbdCVS5/",
@@ -819,8 +1119,8 @@
     }
    ],
    "totaux": {
-    "publications": 11,
-    "vues": 1283,
+    "publications": 16,
+    "vues": 1787,
     "jaime": 4,
     "commentaires": 0,
     "partages": 0
@@ -832,7 +1132,7 @@
    "langue": "fr",
    "nom": "@LumiereVitale",
    "lien": "https://x.com/LumiereVitale",
-   "abonnes": 0,
+   "abonnes": 1,
    "detail": true,
    "publications": [
     {
@@ -846,6 +1146,87 @@
      "partages": 0,
      "num": 1,
      "sujet": "10 000 pas"
+    },
+    {
+     "date": "2026-11-21T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2124208723560431977",
+     "type": "court",
+     "texte": "  adulte sur   dans le monde a",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "  adulte sur   dans le monde a"
+    },
+    {
+     "date": "2026-11-20T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2123846338626666628",
+     "type": "court",
+     "texte": "Un œuf de plus par jour  et to",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Un œuf de plus par jour  et to"
+    },
+    {
+     "date": "2026-11-20T11:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2123740639032680720",
+     "type": "video",
+     "texte": "Une seule nuit de   heures suf",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 6,
+     "sujet": "Sommeil court et glycémie"
+    },
+    {
+     "date": "2026-11-19T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2123483949821493319",
+     "type": "thread",
+     "texte": "Une seule nuit de   heures suf",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 6,
+     "sujet": "Sommeil court et glycémie"
+    },
+    {
+     "date": "2026-11-18T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2123121559824900364",
+     "type": "court",
+     "texte": "Moins de gras pour protéger so",
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Moins de gras pour protéger so"
+    },
+    {
+     "date": "2026-11-18T11:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2123015869181927666",
+     "type": "video",
+     "texte": "Ton meilleur organe anti-diabè",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 5,
+     "sujet": "Le muscle, un organe"
+    },
+    {
+     "date": "2026-11-17T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2122759174388084853",
+     "type": "thread",
+     "texte": "Ton meilleur organe anti-diabè",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 5,
+     "sujet": "Le muscle, un organe"
     },
     {
      "date": "2026-11-16T18:30:00.000Z",
@@ -1032,8 +1413,8 @@
     }
    ],
    "totaux": {
-    "publications": 17,
-    "vues": 0,
+    "publications": 24,
+    "vues": 1,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -1048,6 +1429,87 @@
    "abonnes": 3,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-21T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2124208723380011369",
+     "type": "court",
+     "texte": "  in   adults worldwide has a ",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "  in   adults worldwide has a "
+    },
+    {
+     "date": "2026-11-20T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2123846336743375021",
+     "type": "court",
+     "texte": "One more egg a day  and your c",
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "One more egg a day  and your c"
+    },
+    {
+     "date": "2026-11-20T11:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2123740643528769541",
+     "type": "video",
+     "texte": "A single  -hour night is enoug",
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 6,
+     "sujet": "Short sleep and blood sugar"
+    },
+    {
+     "date": "2026-11-19T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2123483947653099966",
+     "type": "thread",
+     "texte": "A single  -hour night is enoug",
+     "vues": 9,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 6,
+     "sujet": "Short sleep and blood sugar"
+    },
+    {
+     "date": "2026-11-18T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2123121562538643877",
+     "type": "court",
+     "texte": "Eat less fat to protect your h",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Eat less fat to protect your h"
+    },
+    {
+     "date": "2026-11-18T11:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2123015864433664386",
+     "type": "video",
+     "texte": "Your best anti-diabetes organ ",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 5,
+     "sujet": "Muscle is an organ"
+    },
+    {
+     "date": "2026-11-17T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2122759172466835730",
+     "type": "thread",
+     "texte": "Your best anti-diabetes organ ",
+     "vues": 11,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 5,
+     "sujet": "Muscle is an organ"
+    },
     {
      "date": "2026-11-16T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2122396786048598096",
@@ -1087,7 +1549,7 @@
      "lien": "https://x.com/luminavitae_/status/2121672010694852759",
      "type": "thread",
      "texte": "Same calories served. Same sug",
-     "vues": 4,
+     "vues": 8,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1132,7 +1594,7 @@
      "lien": "https://x.com/luminavitae_/status/2120479148552679758",
      "type": "video",
      "texte": "Gram for gram  oysters have mo",
-     "vues": 10,
+     "vues": 11,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1233,8 +1695,8 @@
     }
    ],
    "totaux": {
-    "publications": 16,
-    "vues": 40,
+    "publications": 23,
+    "vues": 67,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -1242,6 +1704,322 @@
   }
  ],
  "videos": [
+  {
+   "num": 10,
+   "sujet": {
+    "fr": "Oméga-3",
+    "en": "Omega-3"
+   },
+   "date": "2026-11-21",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 71,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703867315196136726"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877221735255318"
+    },
+    "facebook-fr": {
+     "vues": 228,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1538775378079879"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1772132904248315"
+    },
+    "instagram-fr": {
+     "vues": 113,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgA4RlrBw9z/"
+    },
+    "instagram-en": {
+     "vues": 71,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgA4LudHGjV/"
+    }
+   }
+  },
+  {
+   "num": 20,
+   "sujet": {
+    "fr": "Alcool modéré",
+    "en": "Moderate drinking"
+   },
+   "date": "2026-11-20",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704735730630741270"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704756982967831810"
+    },
+    "facebook-fr": {
+     "vues": 225,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1815584979694818"
+    },
+    "facebook-en": {
+     "vues": 46,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2369497253591402"
+    },
+    "instagram-fr": {
+     "vues": 95,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df-TbBblbIE/"
+    },
+    "instagram-en": {
+     "vues": 90,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df-TfRDE6_x/"
+    }
+   }
+  },
+  {
+   "num": 6,
+   "sujet": {
+    "fr": "Sommeil court et glycémie",
+    "en": "Short sleep and blood sugar"
+   },
+   "date": "2026-11-19",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 90,
+     "jaime": 10,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703865482293562646"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877023554374914"
+    },
+    "facebook-fr": {
+     "vues": 236,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1682497773514569"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2314043579392858"
+    },
+    "instagram-fr": {
+     "vues": 197,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df7uowaBOg7/"
+    },
+    "instagram-en": {
+     "vues": 120,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df7us4_ii-T/"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2123740639032680720"
+    },
+    "xthread-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2123483949821493319"
+    },
+    "xvideo-en": {
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2123740643528769541"
+    },
+    "xthread-en": {
+     "vues": 9,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2123483947653099966"
+    }
+   }
+  },
+  {
+   "num": 19,
+   "sujet": {
+    "fr": "Vinaigre et glycémie",
+    "en": "Vinegar and blood sugar"
+   },
+   "date": "2026-11-18",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 82,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704734689503890710"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704756485594696982"
+    },
+    "facebook-fr": {
+     "vues": 1,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2077559869629700"
+    },
+    "facebook-en": {
+     "vues": 195,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1795927844789044"
+    },
+    "instagram-fr": {
+     "vues": 197,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df5J20nhZ6i/"
+    },
+    "instagram-en": {
+     "vues": 108,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df5J4GnHw4J/"
+    }
+   }
+  },
+  {
+   "num": 5,
+   "sujet": {
+    "fr": "Le muscle, un organe",
+    "en": "Muscle is an organ"
+   },
+   "date": "2026-11-17",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 99,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703865259215490327"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703876826333973782"
+    },
+    "facebook-fr": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/29060840513539156"
+    },
+    "facebook-en": {
+     "vues": 200,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1216244624721744"
+    },
+    "instagram-fr": {
+     "vues": 189,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/Df2lBFOBaQm/"
+    },
+    "instagram-en": {
+     "vues": 115,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/Df2lF_gExLG/"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2123015869181927666"
+    },
+    "xthread-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2122759174388084853"
+    },
+    "xvideo-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2123015864433664386"
+    },
+    "xthread-en": {
+     "vues": 11,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2122759172466835730"
+    }
+   }
+  },
   {
    "num": 18,
    "sujet": {
@@ -1251,7 +2029,7 @@
    "date": "2026-11-16",
    "cellules": {
     "tiktok-fr": {
-     "vues": 96,
+     "vues": 97,
      "jaime": 2,
      "commentaires": 0,
      "partages": 0,
@@ -1265,7 +2043,7 @@
      "lien": "https://www.tiktok.com/@luminavitae.health/video/7704755971624652054"
     },
     "facebook-fr": {
-     "vues": 230,
+     "vues": 231,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -1303,7 +2081,7 @@
    "date": "2026-11-15",
    "cellules": {
     "tiktok-fr": {
-     "vues": 93,
+     "vues": 95,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -1411,7 +2189,7 @@
      "lien": "https://x.com/luminavitae_/status/2121928704238694553"
     },
     "xthread-en": {
-     "vues": 4,
+     "vues": 8,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1428,7 +2206,7 @@
    "date": "2026-11-13",
    "cellules": {
     "tiktok-fr": {
-     "vues": 85,
+     "vues": 87,
      "jaime": 4,
      "commentaires": 0,
      "partages": 0,
@@ -1480,7 +2258,7 @@
    "date": "2026-11-12",
    "cellules": {
     "tiktok-fr": {
-     "vues": 89,
+     "vues": 90,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1532,7 +2310,7 @@
    "date": "2026-11-11",
    "cellules": {
     "tiktok-fr": {
-     "vues": 86,
+     "vues": 87,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -1633,7 +2411,7 @@
      "lien": "https://x.com/LumiereVitale/status/2120222459202802004"
     },
     "xvideo-en": {
-     "vues": 10,
+     "vues": 11,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1732,8 +2510,8 @@
     "facebook-en": {
      "vues": 321,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/2103407973625530/"
     },
     "instagram-fr": {
@@ -1805,8 +2583,8 @@
     "facebook-en": {
      "vues": 2,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/1953586652283954/"
     },
     "instagram-fr": {
@@ -1857,12 +2635,12 @@
     "facebook-en": {
      "vues": 3,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/2485714275256253/"
     },
     "instagram-fr": {
-     "vues": 111,
+     "vues": 112,
      "jaime": 0,
      "commentaires": 0,
      "partages": null,
@@ -1886,7 +2664,7 @@
    "date": "2026-11-05",
    "cellules": {
     "tiktok-fr": {
-     "vues": 81,
+     "vues": 82,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -1909,8 +2687,8 @@
     "facebook-en": {
      "vues": 208,
      "jaime": 1,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/2224056648488695/"
     },
     "instagram-fr": {
@@ -2325,6 +3103,59 @@
     "x-en": {
      "abonnes": 3,
      "vues": 40,
+     "jaime": 0,
+     "commentaires": 0
+    }
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "comptes": {
+    "tiktok-fr": {
+     "abonnes": 0,
+     "vues": 1376,
+     "jaime": 45,
+     "commentaires": 0
+    },
+    "tiktok-en": {
+     "abonnes": 0,
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "facebook-fr": {
+     "abonnes": 0,
+     "vues": 2480,
+     "jaime": 2,
+     "commentaires": 0
+    },
+    "facebook-en": {
+     "abonnes": 0,
+     "vues": 1286,
+     "jaime": 1,
+     "commentaires": 0
+    },
+    "instagram-fr": {
+     "abonnes": 5,
+     "vues": 2828,
+     "jaime": 11,
+     "commentaires": 0
+    },
+    "instagram-en": {
+     "abonnes": 1,
+     "vues": 1787,
+     "jaime": 4,
+     "commentaires": 0
+    },
+    "x-fr": {
+     "abonnes": 1,
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "x-en": {
+     "abonnes": 3,
+     "vues": 67,
      "jaime": 0,
      "commentaires": 0
     }

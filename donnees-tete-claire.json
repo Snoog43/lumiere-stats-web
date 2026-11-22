@@ -11,8 +11,8 @@
   "x"
  ],
  "note_x": "",
- "maj": "2026-11-17",
- "releve_le": "2026-11-17T11:10:09.356Z",
+ "maj": "2026-11-22",
+ "releve_le": "2026-11-22T13:49:58.413Z",
  "note": "",
  "nonReleve": [],
  "comptes": [
@@ -25,6 +25,56 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-21T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705934231702806",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 14,
+     "sujet": "Règle tes soucis avant d'aller au lit"
+    },
+    {
+     "date": "2026-11-20T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705612440505622",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 13,
+     "sujet": "Le sas de décompression qui t'aide à dormir"
+    },
+    {
+     "date": "2026-11-19T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705384060701974",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 12,
+     "sujet": "Ouvert, fermé ou veille : choisis le mode de ton cerveau"
+    },
+    {
+     "date": "2026-11-18T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705704982103739670",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 11,
+     "sujet": "Mille idées à la seconde ? Ne les perds plus"
+    },
+    {
+     "date": "2026-11-17T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705704709008395542",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 10,
+     "sujet": "Trois réussites par soir, et sans aucun mais"
+    },
     {
      "date": "2026-11-16T18:00:00.000Z",
      "lien": "https://www.tiktok.com/@comprendtoi0/video/7705704503370190102",
@@ -107,7 +157,7 @@
     }
    ],
    "totaux": {
-    "publications": 8,
+    "publications": 13,
     "vues": 0,
     "jaime": 0,
     "commentaires": 0,
@@ -120,9 +170,59 @@
    "langue": "fr",
    "nom": "Tête Claire",
    "lien": "https://www.facebook.com/profile.php?id=61596336331806",
-   "abonnes": 2,
+   "abonnes": 4,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-21T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1681468227325061",
+     "vues": 221,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 14,
+     "sujet": "Règle tes soucis avant d'aller au lit"
+    },
+    {
+     "date": "2026-11-20T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/2058764828139115",
+     "vues": 303,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 13,
+     "sujet": "Le sas de décompression qui t'aide à dormir"
+    },
+    {
+     "date": "2026-11-19T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1164622969472424",
+     "vues": 241,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 12,
+     "sujet": "Ouvert, fermé ou veille : choisis le mode de ton cerveau"
+    },
+    {
+     "date": "2026-11-18T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1392007542782794",
+     "vues": 251,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 11,
+     "sujet": "Mille idées à la seconde ? Ne les perds plus"
+    },
+    {
+     "date": "2026-11-17T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1173694071666875",
+     "vues": 206,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 10,
+     "sujet": "Trois réussites par soir, et sans aucun mais"
+    },
     {
      "date": "2026-11-16T18:00:00.000Z",
      "lien": "https://www.facebook.com/reel/1152886873824787",
@@ -205,8 +305,8 @@
     }
    ],
    "totaux": {
-    "publications": 8,
-    "vues": 1905,
+    "publications": 13,
+    "vues": 3127,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -235,15 +335,27 @@
    "langue": "fr",
    "nom": "@teteclaire_psy",
    "lien": "https://x.com/teteclaire_psy",
-   "abonnes": 3,
+   "abonnes": 2,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-17T18:00:00.000Z",
+     "lien": "https://x.com/teteclaire_psy/status/2122751632874095051",
+     "type": "video",
+     "texte": "Trois réussites par soir  et s",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 10,
+     "sujet": "Trois réussites par soir, et sans aucun mais"
+    },
     {
      "date": "2026-11-16T18:00:00.000Z",
      "lien": "https://x.com/teteclaire_psy/status/2122389242529624308",
      "type": "video",
      "texte": "Ta tête déborde ? Vide-la en c",
-     "vues": 31,
+     "vues": 32,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -336,8 +448,8 @@
     }
    ],
    "totaux": {
-    "publications": 8,
-    "vues": 255,
+    "publications": 9,
+    "vues": 256,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -345,6 +457,128 @@
   }
  ],
  "videos": [
+  {
+   "num": 14,
+   "sujet": {
+    "fr": "Règle tes soucis avant d'aller au lit"
+   },
+   "date": "2026-11-21",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705934231702806"
+    },
+    "facebook-fr": {
+     "vues": 221,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1681468227325061"
+    }
+   }
+  },
+  {
+   "num": 13,
+   "sujet": {
+    "fr": "Le sas de décompression qui t'aide à dormir"
+   },
+   "date": "2026-11-20",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705612440505622"
+    },
+    "facebook-fr": {
+     "vues": 303,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2058764828139115"
+    }
+   }
+  },
+  {
+   "num": 12,
+   "sujet": {
+    "fr": "Ouvert, fermé ou veille : choisis le mode de ton cerveau"
+   },
+   "date": "2026-11-19",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705384060701974"
+    },
+    "facebook-fr": {
+     "vues": 241,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1164622969472424"
+    }
+   }
+  },
+  {
+   "num": 11,
+   "sujet": {
+    "fr": "Mille idées à la seconde ? Ne les perds plus"
+   },
+   "date": "2026-11-18",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705704982103739670"
+    },
+    "facebook-fr": {
+     "vues": 251,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1392007542782794"
+    }
+   }
+  },
+  {
+   "num": 10,
+   "sujet": {
+    "fr": "Trois réussites par soir, et sans aucun mais"
+   },
+   "date": "2026-11-17",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705704709008395542"
+    },
+    "facebook-fr": {
+     "vues": 206,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1173694071666875"
+    },
+    "x-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/teteclaire_psy/status/2122751632874095051"
+    }
+   }
+  },
   {
    "num": 9,
    "sujet": {
@@ -367,7 +601,7 @@
      "lien": "https://www.facebook.com/reel/1152886873824787"
     },
     "x-fr": {
-     "vues": 31,
+     "vues": 32,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -698,6 +932,35 @@
     "x-fr": {
      "abonnes": 3,
      "vues": 255,
+     "jaime": 0,
+     "commentaires": 0
+    }
+   }
+  },
+  {
+   "date": "2026-11-22",
+   "comptes": {
+    "tiktok-fr": {
+     "abonnes": 0,
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "facebook-fr": {
+     "abonnes": 4,
+     "vues": 3127,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "instagram-fr": {
+     "abonnes": 0,
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "x-fr": {
+     "abonnes": 2,
+     "vues": 256,
      "jaime": 0,
      "commentaires": 0
     }
