@@ -11,8 +11,8 @@
   "x"
  ],
  "note_x": "",
- "maj": "2026-11-22",
- "releve_le": "2026-11-22T13:49:58.413Z",
+ "maj": "2026-11-28",
+ "releve_le": "2026-11-28T22:32:00.764Z",
  "note": "",
  "nonReleve": [],
  "comptes": [
@@ -25,6 +25,76 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-28T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705707341651479830",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 21,
+     "sujet": "Remplace tes « je devrais » par « j'aimerais »"
+    },
+    {
+     "date": "2026-11-27T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705707059114757398",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 20,
+     "sujet": "Les deux épitaphes : retrouve ce qui compte vraiment"
+    },
+    {
+     "date": "2026-11-26T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706848883658006",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 19,
+     "sujet": "Une seule relecture, un minuteur, et tu envoies"
+    },
+    {
+     "date": "2026-11-25T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706675570773270",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 18,
+     "sujet": "Trop de tâches ? Trie, puis découpe en miettes"
+    },
+    {
+     "date": "2026-11-24T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706467856338198",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 17,
+     "sujet": "Agis d'abord : la motivation viendra après"
+    },
+    {
+     "date": "2026-11-23T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706290080746774",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 16,
+     "sujet": "Contracte, relâche : détends ton corps en vingt minutes"
+    },
+    {
+     "date": "2026-11-22T18:00:00.000Z",
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706107511164163",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 15,
+     "sujet": "Ton lit, seulement pour dormir : la règle qui change tout"
+    },
     {
      "date": "2026-11-21T18:00:00.000Z",
      "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705934231702806",
@@ -157,7 +227,7 @@
     }
    ],
    "totaux": {
-    "publications": 13,
+    "publications": 20,
     "vues": 0,
     "jaime": 0,
     "commentaires": 0,
@@ -170,9 +240,79 @@
    "langue": "fr",
    "nom": "Tête Claire",
    "lien": "https://www.facebook.com/profile.php?id=61596336331806",
-   "abonnes": 4,
+   "abonnes": 8,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-28T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/27796830866681895",
+     "vues": 256,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 21,
+     "sujet": "Remplace tes « je devrais » par « j'aimerais »"
+    },
+    {
+     "date": "2026-11-27T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1205250448507566",
+     "vues": 263,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 20,
+     "sujet": "Les deux épitaphes : retrouve ce qui compte vraiment"
+    },
+    {
+     "date": "2026-11-26T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1141688332106064",
+     "vues": 261,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 19,
+     "sujet": "Une seule relecture, un minuteur, et tu envoies"
+    },
+    {
+     "date": "2026-11-25T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/2276472832897953",
+     "vues": 263,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 18,
+     "sujet": "Trop de tâches ? Trie, puis découpe en miettes"
+    },
+    {
+     "date": "2026-11-24T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/2018996435436309",
+     "vues": 307,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 17,
+     "sujet": "Agis d'abord : la motivation viendra après"
+    },
+    {
+     "date": "2026-11-23T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1642540723863783",
+     "vues": 219,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 16,
+     "sujet": "Contracte, relâche : détends ton corps en vingt minutes"
+    },
+    {
+     "date": "2026-11-22T18:00:00Z",
+     "lien": "https://www.facebook.com/reel/1162998816104685",
+     "vues": 214,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 15,
+     "sujet": "Ton lit, seulement pour dormir : la règle qui change tout"
+    },
     {
      "date": "2026-11-21T18:00:00Z",
      "lien": "https://www.facebook.com/reel/1681468227325061",
@@ -186,7 +326,7 @@
     {
      "date": "2026-11-20T18:00:00Z",
      "lien": "https://www.facebook.com/reel/2058764828139115",
-     "vues": 303,
+     "vues": 305,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -305,8 +445,8 @@
     }
    ],
    "totaux": {
-    "publications": 13,
-    "vues": 3127,
+    "publications": 20,
+    "vues": 4912,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -335,7 +475,7 @@
    "langue": "fr",
    "nom": "@teteclaire_psy",
    "lien": "https://x.com/teteclaire_psy",
-   "abonnes": 2,
+   "abonnes": 3,
    "detail": true,
    "publications": [
     {
@@ -458,6 +598,167 @@
  ],
  "videos": [
   {
+   "num": 21,
+   "sujet": {
+    "fr": "Remplace tes « je devrais » par « j'aimerais »"
+   },
+   "date": "2026-11-28",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705707341651479830"
+    },
+    "facebook-fr": {
+     "vues": 256,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/27796830866681895"
+    }
+   }
+  },
+  {
+   "num": 20,
+   "sujet": {
+    "fr": "Les deux épitaphes : retrouve ce qui compte vraiment"
+   },
+   "date": "2026-11-27",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705707059114757398"
+    },
+    "facebook-fr": {
+     "vues": 263,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1205250448507566"
+    }
+   }
+  },
+  {
+   "num": 19,
+   "sujet": {
+    "fr": "Une seule relecture, un minuteur, et tu envoies"
+   },
+   "date": "2026-11-26",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706848883658006"
+    },
+    "facebook-fr": {
+     "vues": 261,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1141688332106064"
+    }
+   }
+  },
+  {
+   "num": 18,
+   "sujet": {
+    "fr": "Trop de tâches ? Trie, puis découpe en miettes"
+   },
+   "date": "2026-11-25",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706675570773270"
+    },
+    "facebook-fr": {
+     "vues": 263,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2276472832897953"
+    }
+   }
+  },
+  {
+   "num": 17,
+   "sujet": {
+    "fr": "Agis d'abord : la motivation viendra après"
+   },
+   "date": "2026-11-24",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706467856338198"
+    },
+    "facebook-fr": {
+     "vues": 307,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2018996435436309"
+    }
+   }
+  },
+  {
+   "num": 16,
+   "sujet": {
+    "fr": "Contracte, relâche : détends ton corps en vingt minutes"
+   },
+   "date": "2026-11-23",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706290080746774"
+    },
+    "facebook-fr": {
+     "vues": 219,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1642540723863783"
+    }
+   }
+  },
+  {
+   "num": 15,
+   "sujet": {
+    "fr": "Ton lit, seulement pour dormir : la règle qui change tout"
+   },
+   "date": "2026-11-22",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@comprendtoi0/video/7705706107511164163"
+    },
+    "facebook-fr": {
+     "vues": 214,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1162998816104685"
+    }
+   }
+  },
+  {
    "num": 14,
    "sujet": {
     "fr": "Règle tes soucis avant d'aller au lit"
@@ -495,7 +796,7 @@
      "lien": "https://www.tiktok.com/@comprendtoi0/video/7705705612440505622"
     },
     "facebook-fr": {
-     "vues": 303,
+     "vues": 305,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -960,6 +1261,35 @@
     },
     "x-fr": {
      "abonnes": 2,
+     "vues": 256,
+     "jaime": 0,
+     "commentaires": 0
+    }
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "comptes": {
+    "tiktok-fr": {
+     "abonnes": 0,
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "facebook-fr": {
+     "abonnes": 8,
+     "vues": 4912,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "instagram-fr": {
+     "abonnes": 0,
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "x-fr": {
+     "abonnes": 3,
      "vues": 256,
      "jaime": 0,
      "commentaires": 0

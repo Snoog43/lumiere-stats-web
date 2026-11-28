@@ -13,8 +13,8 @@
   "xthread"
  ],
  "note_x": "Sur X, la vidéo et le thread du même sujet sont dans deux colonnes.",
- "maj": "2026-11-22",
- "releve_le": "2026-11-22T13:49:58.322Z",
+ "maj": "2026-11-28",
+ "releve_le": "2026-11-28T22:32:00.676Z",
  "note": "",
  "nonReleve": [],
  "comptes": [
@@ -27,6 +27,76 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-28T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704736913479159062",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 25,
+     "sujet": "Aliments fermentés et microbiote"
+    },
+    {
+     "date": "2026-11-27T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704736927643127062",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 24,
+     "sujet": "Respirer lentement"
+    },
+    {
+     "date": "2026-11-26T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703866139054476567",
+     "vues": 75,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 8,
+     "sujet": "Magnésium"
+    },
+    {
+     "date": "2026-11-25T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704736922630966550",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 23,
+     "sujet": "120 minutes de nature"
+    },
+    {
+     "date": "2026-11-24T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704737594994609430",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 22,
+     "sujet": "Le froid et ton corps"
+    },
+    {
+     "date": "2026-11-23T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703865905305963798",
+     "vues": 67,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 7,
+     "sujet": "Café et horaire"
+    },
+    {
+     "date": "2026-11-22T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704734499631844630",
+     "vues": 78,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 21,
+     "sujet": "Sauna et cœur"
+    },
     {
      "date": "2026-11-21T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7703867315196136726",
@@ -50,7 +120,7 @@
     {
      "date": "2026-11-19T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7703865482293562646",
-     "vues": 90,
+     "vues": 94,
      "jaime": 10,
      "commentaires": 0,
      "partages": 0,
@@ -90,7 +160,7 @@
     {
      "date": "2026-11-15T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7704735725119376662",
-     "vues": 95,
+     "vues": 97,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -160,7 +230,7 @@
     {
      "date": "2026-11-08T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7703863119973584150",
-     "vues": 77,
+     "vues": 78,
      "jaime": 5,
      "commentaires": 0,
      "partages": 0,
@@ -199,9 +269,9 @@
     }
    ],
    "totaux": {
-    "publications": 17,
-    "vues": 1376,
-    "jaime": 45,
+    "publications": 24,
+    "vues": 1603,
+    "jaime": 52,
     "commentaires": 0,
     "partages": 0
    }
@@ -215,6 +285,76 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-28T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704759538712399126",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 25,
+     "sujet": "Fermented foods and your gut"
+    },
+    {
+     "date": "2026-11-27T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704759044203875606",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 24,
+     "sujet": "Slow breathing"
+    },
+    {
+     "date": "2026-11-26T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877408838913302",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 8,
+     "sujet": "Magnesium"
+    },
+    {
+     "date": "2026-11-25T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704758621820783894",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 23,
+     "sujet": "120 minutes of nature"
+    },
+    {
+     "date": "2026-11-24T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704758059666574614",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 22,
+     "sujet": "Cold and your body"
+    },
+    {
+     "date": "2026-11-23T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877249560251670",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 7,
+     "sujet": "Coffee timing"
+    },
+    {
+     "date": "2026-11-22T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704757545403026710",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 21,
+     "sujet": "Sauna and your heart"
+    },
     {
      "date": "2026-11-21T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877221735255318",
@@ -377,7 +517,7 @@
     }
    ],
    "totaux": {
-    "publications": 16,
+    "publications": 23,
     "vues": 0,
     "jaime": 0,
     "commentaires": 0,
@@ -394,9 +534,79 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-28T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1685202533161413",
+     "vues": 346,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 25,
+     "sujet": "Aliments fermentés et microbiote"
+    },
+    {
+     "date": "2026-11-27T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/2023542984995660",
+     "vues": 178,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 24,
+     "sujet": "Respirer lentement"
+    },
+    {
+     "date": "2026-11-26T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1456420299449787",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 8,
+     "sujet": "Magnésium"
+    },
+    {
+     "date": "2026-11-25T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1456053032691789",
+     "vues": 198,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 23,
+     "sujet": "120 minutes de nature"
+    },
+    {
+     "date": "2026-11-24T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1638198131127289",
+     "vues": 364,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 22,
+     "sujet": "Le froid et ton corps"
+    },
+    {
+     "date": "2026-11-23T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1123014617246531",
+     "vues": 1,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 7,
+     "sujet": "Café et horaire"
+    },
+    {
+     "date": "2026-11-22T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1777445876674812",
+     "vues": 1,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 21,
+     "sujet": "Sauna et cœur"
+    },
+    {
      "date": "2026-11-21T18:30:00Z",
      "lien": "https://www.facebook.com/reel/1538775378079879",
-     "vues": 228,
+     "vues": 235,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -528,8 +738,8 @@
      "lien": "https://www.facebook.com/reel/1639162277991688/",
      "vues": 241,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 1,
      "sujet": "10 000 pas"
     },
@@ -538,8 +748,8 @@
      "lien": "https://www.facebook.com/reel/28119581957718602/",
      "vues": 208,
      "jaime": 1,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 13,
      "sujet": "VO2max et longévité"
     },
@@ -548,8 +758,8 @@
      "lien": "https://www.facebook.com/reel/1786462109244868/",
      "vues": 5,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 12,
      "sujet": "Force de la poigne"
     },
@@ -558,15 +768,15 @@
      "lien": "https://www.facebook.com/reel/1562875678977214/",
      "vues": 265,
      "jaime": 1,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "num": 2,
      "sujet": "Marcher après manger"
     }
    ],
    "totaux": {
-    "publications": 17,
-    "vues": 2480,
+    "publications": 24,
+    "vues": 3575,
     "jaime": 2,
     "commentaires": 0,
     "partages": 0
@@ -581,6 +791,76 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-28T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/2204109253478620",
+     "vues": 10,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 25,
+     "sujet": "Fermented foods and your gut"
+    },
+    {
+     "date": "2026-11-27T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1124092936906077",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 24,
+     "sujet": "Slow breathing"
+    },
+    {
+     "date": "2026-11-26T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1183830360881569",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 8,
+     "sujet": "Magnesium"
+    },
+    {
+     "date": "2026-11-25T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1652856635748489",
+     "vues": 75,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 23,
+     "sujet": "120 minutes of nature"
+    },
+    {
+     "date": "2026-11-24T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/2259370551277491",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 22,
+     "sujet": "Cold and your body"
+    },
+    {
+     "date": "2026-11-23T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/1177149364836656",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 7,
+     "sujet": "Coffee timing"
+    },
+    {
+     "date": "2026-11-22T18:30:00Z",
+     "lien": "https://www.facebook.com/reel/3350575308666131",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 21,
+     "sujet": "Sauna and your heart"
+    },
     {
      "date": "2026-11-21T18:30:00Z",
      "lien": "https://www.facebook.com/reel/1772132904248315",
@@ -744,7 +1024,7 @@
     {
      "date": "2026-11-05T18:30:00Z",
      "lien": "https://www.facebook.com/reel/2224056648488695/",
-     "vues": 208,
+     "vues": 209,
      "jaime": 1,
      "commentaires": null,
      "partages": null,
@@ -753,8 +1033,8 @@
     }
    ],
    "totaux": {
-    "publications": 17,
-    "vues": 1286,
+    "publications": 24,
+    "vues": 1372,
     "jaime": 1,
     "commentaires": 0,
     "partages": 0
@@ -769,6 +1049,76 @@
    "abonnes": 5,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-28T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgS5vWQhdLv/",
+     "vues": 83,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 25,
+     "sujet": "Aliments fermentés et microbiote"
+    },
+    {
+     "date": "2026-11-27T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgQU-AyTbOA/",
+     "vues": 71,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 24,
+     "sujet": "Respirer lentement"
+    },
+    {
+     "date": "2026-11-26T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgNwLj2OL8b/",
+     "vues": 107,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 8,
+     "sujet": "Magnésium"
+    },
+    {
+     "date": "2026-11-25T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgLLZHCp6RM/",
+     "vues": 107,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 23,
+     "sujet": "120 minutes de nature"
+    },
+    {
+     "date": "2026-11-24T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgImnb4w24j/",
+     "vues": 114,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 22,
+     "sujet": "Le froid et ton corps"
+    },
+    {
+     "date": "2026-11-23T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgGB4UnPTFA/",
+     "vues": 110,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 7,
+     "sujet": "Café et horaire"
+    },
+    {
+     "date": "2026-11-22T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgDdDOZuniN/",
+     "vues": 129,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 21,
+     "sujet": "Sauna et cœur"
+    },
     {
      "date": "2026-11-21T18:30:00Z",
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgA4RlrBw9z/",
@@ -941,9 +1291,9 @@
     }
    ],
    "totaux": {
-    "publications": 17,
-    "vues": 2828,
-    "jaime": 11,
+    "publications": 24,
+    "vues": 3549,
+    "jaime": 14,
     "commentaires": 0,
     "partages": 0
    }
@@ -958,9 +1308,79 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-28T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgS5xA7DrRV/",
+     "vues": 67,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 25,
+     "sujet": "Fermented foods and your gut"
+    },
+    {
+     "date": "2026-11-27T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgQU_NSE6G-/",
+     "vues": 80,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 24,
+     "sujet": "Slow breathing"
+    },
+    {
+     "date": "2026-11-26T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgNwN5Oob3p/",
+     "vues": 79,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 8,
+     "sujet": "Magnesium"
+    },
+    {
+     "date": "2026-11-25T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgLLZsGjZ6b/",
+     "vues": 93,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 23,
+     "sujet": "120 minutes of nature"
+    },
+    {
+     "date": "2026-11-24T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgImopMke3s/",
+     "vues": 118,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": null,
+     "num": 22,
+     "sujet": "Cold and your body"
+    },
+    {
+     "date": "2026-11-23T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgGBzYvjhnC/",
+     "vues": 120,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 7,
+     "sujet": "Coffee timing"
+    },
+    {
+     "date": "2026-11-22T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgDdEf_EiuS/",
+     "vues": 90,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 21,
+     "sujet": "Sauna and your heart"
+    },
+    {
      "date": "2026-11-21T18:30:00Z",
      "lien": "https://www.instagram.com/luminavitae.health/reel/DgA4LudHGjV/",
-     "vues": 71,
+     "vues": 73,
      "jaime": 0,
      "commentaires": 0,
      "partages": null,
@@ -1119,9 +1539,9 @@
     }
    ],
    "totaux": {
-    "publications": 16,
-    "vues": 1787,
-    "jaime": 4,
+    "publications": 23,
+    "vues": 2436,
+    "jaime": 8,
     "commentaires": 0,
     "partages": 0
    }
@@ -1132,7 +1552,7 @@
    "langue": "fr",
    "nom": "@LumiereVitale",
    "lien": "https://x.com/LumiereVitale",
-   "abonnes": 1,
+   "abonnes": 0,
    "detail": true,
    "publications": [
     {
@@ -1146,6 +1566,110 @@
      "partages": 0,
      "num": 1,
      "sujet": "10 000 pas"
+    },
+    {
+     "date": "2026-11-28T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2126745440720679235",
+     "type": "thread",
+     "texte": "       adultes.       UI de vi",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 9,
+     "sujet": "Vitamine D"
+    },
+    {
+     "date": "2026-11-27T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2126383050665685482",
+     "type": "court",
+     "texte": "Plus de   heures assis par jou",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Plus de   heures assis par jou"
+    },
+    {
+     "date": "2026-11-27T11:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2126277360152432925",
+     "type": "video",
+     "texte": "Ta prise de sang peut afficher",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 8,
+     "sujet": "Magnésium"
+    },
+    {
+     "date": "2026-11-26T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2126020666147398118",
+     "type": "thread",
+     "texte": "Ta prise de sang peut afficher",
+     "vues": 2,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 8,
+     "sujet": "Magnésium"
+    },
+    {
+     "date": "2026-11-25T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2125658277132353565",
+     "type": "court",
+     "texte": "Contre la tension  la chaise c",
+     "vues": 2,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Contre la tension  la chaise c"
+    },
+    {
+     "date": "2026-11-24T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2125295888864055505",
+     "type": "court",
+     "texte": "Ta balance ne dit pas où est t",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Ta balance ne dit pas où est t"
+    },
+    {
+     "date": "2026-11-24T11:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2125190190473920943",
+     "type": "video",
+     "texte": "Ton café de    heures peut enc",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 7,
+     "sujet": "Café et horaire"
+    },
+    {
+     "date": "2026-11-23T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2124933501174645156",
+     "type": "thread",
+     "texte": "Ton café de    h peut encore r",
+     "vues": 3,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 7,
+     "sujet": "Café et horaire"
+    },
+    {
+     "date": "2026-11-22T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2124571111161467192",
+     "type": "court",
+     "texte": "  litre de cola par jour penda",
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "  litre de cola par jour penda"
     },
     {
      "date": "2026-11-21T18:30:00.000Z",
@@ -1172,14 +1696,13 @@
     {
      "date": "2026-11-20T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2123740639032680720",
-     "type": "video",
+     "type": "court",
      "texte": "Une seule nuit de   heures suf",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "num": 6,
-     "sujet": "Sommeil court et glycémie"
+     "sujet": "Une seule nuit de   heures suf"
     },
     {
      "date": "2026-11-19T18:30:00.000Z",
@@ -1207,14 +1730,13 @@
     {
      "date": "2026-11-18T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2123015869181927666",
-     "type": "video",
+     "type": "court",
      "texte": "Ton meilleur organe anti-diabè",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "num": 5,
-     "sujet": "Le muscle, un organe"
+     "sujet": "Ton meilleur organe anti-diabè"
     },
     {
      "date": "2026-11-17T18:30:00.000Z",
@@ -1253,14 +1775,13 @@
     {
      "date": "2026-11-15T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2121928699692085249",
-     "type": "video",
+     "type": "court",
      "texte": "Même menu  même sucre  même se",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "num": 4,
-     "sujet": "Ultra-transformés"
+     "sujet": "Même menu  même sucre  même se"
     },
     {
      "date": "2026-11-14T18:30:00.000Z",
@@ -1310,14 +1831,13 @@
     {
      "date": "2026-11-11T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2120479151614525615",
-     "type": "video",
+     "type": "court",
      "texte": "À poids égal  l'huître contien",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "num": 3,
-     "sujet": "Zinc et huîtres"
+     "sujet": "À poids égal  l'huître contien"
     },
     {
      "date": "2026-11-10T18:30:00.000Z",
@@ -1378,14 +1898,13 @@
     {
      "date": "2026-11-06T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2118667208918208529",
-     "type": "video",
+     "type": "court",
      "texte": "Marcher    minutes après chaqu",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "num": 2,
-     "sujet": "Marcher après manger"
+     "sujet": "Marcher    minutes après chaqu"
     },
     {
      "date": "2026-11-05T18:30:00.000Z",
@@ -1402,19 +1921,18 @@
     {
      "date": "2026-11-03T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2117580049650205061",
-     "type": "video",
+     "type": "court",
      "texte": "Arrête de viser        pas par",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "num": 1,
-     "sujet": "10 000 pas"
+     "sujet": "Arrête de viser        pas par"
     }
    ],
    "totaux": {
-    "publications": 24,
-    "vues": 1,
+    "publications": 33,
+    "vues": 9,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -1430,11 +1948,115 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-28T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2126745441756946641",
+     "type": "thread",
+     "texte": "       adults.       IU of vit",
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 9,
+     "sujet": "Vitamin D"
+    },
+    {
+     "date": "2026-11-27T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2126383052377280835",
+     "type": "court",
+     "texte": "More than   hours sitting a da",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "More than   hours sitting a da"
+    },
+    {
+     "date": "2026-11-27T11:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2126277356503323029",
+     "type": "video",
+     "texte": "Your blood test can say magnes",
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 8,
+     "sujet": "Magnesium"
+    },
+    {
+     "date": "2026-11-26T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2126020665736130859",
+     "type": "thread",
+     "texte": "Your blood test can say \"magne",
+     "vues": 7,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 8,
+     "sujet": "Magnesium"
+    },
+    {
+     "date": "2026-11-25T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2125658274976465011",
+     "type": "court",
+     "texte": "For blood pressure  the wall s",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "For blood pressure  the wall s"
+    },
+    {
+     "date": "2026-11-24T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2125295889854169555",
+     "type": "court",
+     "texte": "Your scale can't tell where yo",
+     "vues": 5,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Your scale can't tell where yo"
+    },
+    {
+     "date": "2026-11-24T11:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2125190195813261732",
+     "type": "video",
+     "texte": "Your   p.m. coffee can still c",
+     "vues": 2,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 7,
+     "sujet": "Coffee timing"
+    },
+    {
+     "date": "2026-11-23T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2124933501237752256",
+     "type": "thread",
+     "texte": "Your   p.m. coffee can still c",
+     "vues": 10,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 7,
+     "sujet": "Coffee timing"
+    },
+    {
+     "date": "2026-11-22T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2124571112562721017",
+     "type": "court",
+     "texte": "  liter of cola a day for   mo",
+     "vues": 2,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "  liter of cola a day for   mo"
+    },
+    {
      "date": "2026-11-21T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2124208723380011369",
      "type": "court",
      "texte": "  in   adults worldwide has a ",
-     "vues": 0,
+     "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1456,7 +2078,7 @@
      "lien": "https://x.com/luminavitae_/status/2123740643528769541",
      "type": "video",
      "texte": "A single  -hour night is enoug",
-     "vues": 1,
+     "vues": 3,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1468,7 +2090,7 @@
      "lien": "https://x.com/luminavitae_/status/2123483947653099966",
      "type": "thread",
      "texte": "A single  -hour night is enoug",
-     "vues": 9,
+     "vues": 18,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1480,7 +2102,7 @@
      "lien": "https://x.com/luminavitae_/status/2123121562538643877",
      "type": "court",
      "texte": "Eat less fat to protect your h",
-     "vues": 0,
+     "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1503,7 +2125,7 @@
      "lien": "https://x.com/luminavitae_/status/2122759172466835730",
      "type": "thread",
      "texte": "Your best anti-diabetes organ ",
-     "vues": 11,
+     "vues": 14,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1695,8 +2317,8 @@
     }
    ],
    "totaux": {
-    "publications": 23,
-    "vues": 67,
+    "publications": 32,
+    "vues": 111,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -1704,6 +2326,426 @@
   }
  ],
  "videos": [
+  {
+   "num": 25,
+   "sujet": {
+    "fr": "Aliments fermentés et microbiote",
+    "en": "Fermented foods and your gut"
+   },
+   "date": "2026-11-28",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704736913479159062"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704759538712399126"
+    },
+    "facebook-fr": {
+     "vues": 346,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1685202533161413"
+    },
+    "facebook-en": {
+     "vues": 10,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2204109253478620"
+    },
+    "instagram-fr": {
+     "vues": 83,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgS5vWQhdLv/"
+    },
+    "instagram-en": {
+     "vues": 67,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgS5xA7DrRV/"
+    }
+   }
+  },
+  {
+   "num": 24,
+   "sujet": {
+    "fr": "Respirer lentement",
+    "en": "Slow breathing"
+   },
+   "date": "2026-11-27",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704736927643127062"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704759044203875606"
+    },
+    "facebook-fr": {
+     "vues": 178,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2023542984995660"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1124092936906077"
+    },
+    "instagram-fr": {
+     "vues": 71,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgQU-AyTbOA/"
+    },
+    "instagram-en": {
+     "vues": 80,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgQU_NSE6G-/"
+    }
+   }
+  },
+  {
+   "num": 8,
+   "sujet": {
+    "fr": "Magnésium",
+    "en": "Magnesium"
+   },
+   "date": "2026-11-26",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 75,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703866139054476567"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877408838913302"
+    },
+    "facebook-fr": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1456420299449787"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1183830360881569"
+    },
+    "instagram-fr": {
+     "vues": 107,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgNwLj2OL8b/"
+    },
+    "instagram-en": {
+     "vues": 79,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgNwN5Oob3p/"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2126277360152432925"
+    },
+    "xthread-fr": {
+     "vues": 2,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2126020666147398118"
+    },
+    "xvideo-en": {
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2126277356503323029"
+    },
+    "xthread-en": {
+     "vues": 7,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2126020665736130859"
+    }
+   }
+  },
+  {
+   "num": 23,
+   "sujet": {
+    "fr": "120 minutes de nature",
+    "en": "120 minutes of nature"
+   },
+   "date": "2026-11-25",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704736922630966550"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704758621820783894"
+    },
+    "facebook-fr": {
+     "vues": 198,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1456053032691789"
+    },
+    "facebook-en": {
+     "vues": 75,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1652856635748489"
+    },
+    "instagram-fr": {
+     "vues": 107,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgLLZHCp6RM/"
+    },
+    "instagram-en": {
+     "vues": 93,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgLLZsGjZ6b/"
+    }
+   }
+  },
+  {
+   "num": 22,
+   "sujet": {
+    "fr": "Le froid et ton corps",
+    "en": "Cold and your body"
+   },
+   "date": "2026-11-24",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704737594994609430"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704758059666574614"
+    },
+    "facebook-fr": {
+     "vues": 364,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1638198131127289"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2259370551277491"
+    },
+    "instagram-fr": {
+     "vues": 114,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgImnb4w24j/"
+    },
+    "instagram-en": {
+     "vues": 118,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgImopMke3s/"
+    }
+   }
+  },
+  {
+   "num": 7,
+   "sujet": {
+    "fr": "Café et horaire",
+    "en": "Coffee timing"
+   },
+   "date": "2026-11-23",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 67,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7703865905305963798"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877249560251670"
+    },
+    "facebook-fr": {
+     "vues": 1,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1123014617246531"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1177149364836656"
+    },
+    "instagram-fr": {
+     "vues": 110,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgGB4UnPTFA/"
+    },
+    "instagram-en": {
+     "vues": 120,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgGBzYvjhnC/"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2125190190473920943"
+    },
+    "xthread-fr": {
+     "vues": 3,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2124933501174645156"
+    },
+    "xvideo-en": {
+     "vues": 2,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2125190195813261732"
+    },
+    "xthread-en": {
+     "vues": 10,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2124933501237752256"
+    }
+   }
+  },
+  {
+   "num": 21,
+   "sujet": {
+    "fr": "Sauna et cœur",
+    "en": "Sauna and your heart"
+   },
+   "date": "2026-11-22",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 78,
+     "jaime": 3,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704734499631844630"
+    },
+    "tiktok-en": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@luminavitae.health/video/7704757545403026710"
+    },
+    "facebook-fr": {
+     "vues": 1,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1777445876674812"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/3350575308666131"
+    },
+    "instagram-fr": {
+     "vues": 129,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgDdDOZuniN/"
+    },
+    "instagram-en": {
+     "vues": 90,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgDdEf_EiuS/"
+    }
+   }
+  },
   {
    "num": 10,
    "sujet": {
@@ -1727,7 +2769,7 @@
      "lien": "https://www.tiktok.com/@luminavitae.health/video/7703877221735255318"
     },
     "facebook-fr": {
-     "vues": 228,
+     "vues": 235,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -1748,7 +2790,7 @@
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgA4RlrBw9z/"
     },
     "instagram-en": {
-     "vues": 71,
+     "vues": 73,
      "jaime": 0,
      "commentaires": 0,
      "partages": null,
@@ -1817,7 +2859,7 @@
    "date": "2026-11-19",
    "cellules": {
     "tiktok-fr": {
-     "vues": 90,
+     "vues": 94,
      "jaime": 10,
      "commentaires": 0,
      "partages": 0,
@@ -1858,13 +2900,6 @@
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/Df7us4_ii-T/"
     },
-    "xvideo-fr": {
-     "vues": 0,
-     "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
-     "lien": "https://x.com/LumiereVitale/status/2123740639032680720"
-    },
     "xthread-fr": {
      "vues": 0,
      "jaime": 0,
@@ -1873,14 +2908,14 @@
      "lien": "https://x.com/LumiereVitale/status/2123483949821493319"
     },
     "xvideo-en": {
-     "vues": 1,
+     "vues": 3,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/luminavitae_/status/2123740643528769541"
     },
     "xthread-en": {
-     "vues": 9,
+     "vues": 18,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1990,13 +3025,6 @@
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/Df2lF_gExLG/"
     },
-    "xvideo-fr": {
-     "vues": 0,
-     "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
-     "lien": "https://x.com/LumiereVitale/status/2123015869181927666"
-    },
     "xthread-fr": {
      "vues": 0,
      "jaime": 0,
@@ -2012,7 +3040,7 @@
      "lien": "https://x.com/luminavitae_/status/2123015864433664386"
     },
     "xthread-en": {
-     "vues": 11,
+     "vues": 14,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -2081,7 +3109,7 @@
    "date": "2026-11-15",
    "cellules": {
     "tiktok-fr": {
-     "vues": 95,
+     "vues": 97,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -2166,13 +3194,6 @@
      "commentaires": 0,
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/Dfu2rZcD1Yg/"
-    },
-    "xvideo-fr": {
-     "vues": 0,
-     "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
-     "lien": "https://x.com/LumiereVitale/status/2121928699692085249"
     },
     "xthread-fr": {
      "vues": 0,
@@ -2298,6 +3319,20 @@
      "commentaires": 0,
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/DfptE6NFAUw/"
+    },
+    "xthread-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2126745440720679235"
+    },
+    "xthread-en": {
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2126745441756946641"
     }
    }
   },
@@ -2396,13 +3431,6 @@
      "partages": null,
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/DfkjeiIiuVt/"
     },
-    "xvideo-fr": {
-     "vues": 0,
-     "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
-     "lien": "https://x.com/LumiereVitale/status/2120479151614525615"
-    },
     "xthread-fr": {
      "vues": 0,
      "jaime": 0,
@@ -2487,7 +3515,7 @@
    "date": "2026-11-08",
    "cellules": {
     "tiktok-fr": {
-     "vues": 77,
+     "vues": 78,
      "jaime": 5,
      "commentaires": 0,
      "partages": 0,
@@ -2503,8 +3531,8 @@
     "facebook-fr": {
      "vues": 241,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/1639162277991688/"
     },
     "facebook-en": {
@@ -2534,13 +3562,6 @@
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/LumiereVitale/status/2116960966357201391"
-    },
-    "xvideo-fr": {
-     "vues": 0,
-     "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
-     "lien": "https://x.com/LumiereVitale/status/2117580049650205061"
     },
     "xvideo-en": {
      "vues": 0,
@@ -2576,8 +3597,8 @@
     "facebook-fr": {
      "vues": 208,
      "jaime": 1,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/28119581957718602/"
     },
     "facebook-en": {
@@ -2628,8 +3649,8 @@
     "facebook-fr": {
      "vues": 5,
      "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/1786462109244868/"
     },
     "facebook-en": {
@@ -2680,12 +3701,12 @@
     "facebook-fr": {
      "vues": 265,
      "jaime": 1,
-     "commentaires": 0,
-     "partages": 0,
+     "commentaires": null,
+     "partages": null,
      "lien": "https://www.facebook.com/reel/1562875678977214/"
     },
     "facebook-en": {
-     "vues": 208,
+     "vues": 209,
      "jaime": 1,
      "commentaires": null,
      "partages": null,
@@ -2704,13 +3725,6 @@
      "commentaires": 0,
      "partages": 0,
      "lien": "https://www.instagram.com/luminavitae.health/reel/DfXrgEGDye1/"
-    },
-    "xvideo-fr": {
-     "vues": 0,
-     "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
-     "lien": "https://x.com/LumiereVitale/status/2118667208918208529"
     },
     "xthread-fr": {
      "vues": 0,
@@ -3156,6 +4170,59 @@
     "x-en": {
      "abonnes": 3,
      "vues": 67,
+     "jaime": 0,
+     "commentaires": 0
+    }
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "comptes": {
+    "tiktok-fr": {
+     "abonnes": 0,
+     "vues": 1603,
+     "jaime": 52,
+     "commentaires": 0
+    },
+    "tiktok-en": {
+     "abonnes": 0,
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "facebook-fr": {
+     "abonnes": 0,
+     "vues": 3575,
+     "jaime": 2,
+     "commentaires": 0
+    },
+    "facebook-en": {
+     "abonnes": 0,
+     "vues": 1372,
+     "jaime": 1,
+     "commentaires": 0
+    },
+    "instagram-fr": {
+     "abonnes": 5,
+     "vues": 3549,
+     "jaime": 14,
+     "commentaires": 0
+    },
+    "instagram-en": {
+     "abonnes": 1,
+     "vues": 2436,
+     "jaime": 8,
+     "commentaires": 0
+    },
+    "x-fr": {
+     "abonnes": 0,
+     "vues": 9,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "x-en": {
+     "abonnes": 3,
+     "vues": 111,
      "jaime": 0,
      "commentaires": 0
     }
