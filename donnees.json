@@ -13,8 +13,8 @@
   "xthread"
  ],
  "note_x": "Sur X, la vidéo et le thread du même sujet sont dans deux colonnes.",
- "maj": "2026-11-28",
- "releve_le": "2026-11-28T22:32:00.676Z",
+ "maj": "2026-12-01",
+ "releve_le": "2026-12-01T09:41:39.565Z",
  "note": "",
  "nonReleve": [],
  "comptes": [
@@ -27,6 +27,16 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-29T18:30:00.000Z",
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704737609246887190",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 26,
+     "sujet": "Fibres"
+    },
     {
      "date": "2026-11-28T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7704736913479159062",
@@ -80,7 +90,7 @@
     {
      "date": "2026-11-23T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7703865905305963798",
-     "vues": 67,
+     "vues": 68,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -210,7 +220,7 @@
     {
      "date": "2026-11-10T18:30:00.000Z",
      "lien": "https://www.tiktok.com/@ledadventure/video/7703863631053720854",
-     "vues": 89,
+     "vues": 90,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -269,8 +279,8 @@
     }
    ],
    "totaux": {
-    "publications": 24,
-    "vues": 1603,
+    "publications": 25,
+    "vues": 1605,
     "jaime": 52,
     "commentaires": 0,
     "partages": 0
@@ -534,9 +544,29 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-30T18:30:00.000Z",
+     "lien": "https://www.facebook.com/reel/1165070269203030",
+     "vues": 255,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 27,
+     "sujet": "Huile d'olive"
+    },
+    {
+     "date": "2026-11-29T18:30:00.000Z",
+     "lien": "https://www.facebook.com/reel/2184114385649607",
+     "vues": 265,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 26,
+     "sujet": "Fibres"
+    },
+    {
      "date": "2026-11-28T18:30:00Z",
      "lien": "https://www.facebook.com/reel/1685202533161413",
-     "vues": 346,
+     "vues": 350,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -566,7 +596,7 @@
     {
      "date": "2026-11-25T18:30:00Z",
      "lien": "https://www.facebook.com/reel/1456053032691789",
-     "vues": 198,
+     "vues": 199,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -735,7 +765,7 @@
     },
     {
      "date": "2026-11-08T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/1639162277991688/",
+     "lien": "https://www.facebook.com/reel/1639162277991688",
      "vues": 241,
      "jaime": 0,
      "commentaires": null,
@@ -745,7 +775,7 @@
     },
     {
      "date": "2026-11-07T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/28119581957718602/",
+     "lien": "https://www.facebook.com/reel/28119581957718602",
      "vues": 208,
      "jaime": 1,
      "commentaires": null,
@@ -755,7 +785,7 @@
     },
     {
      "date": "2026-11-06T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/1786462109244868/",
+     "lien": "https://www.facebook.com/reel/1786462109244868",
      "vues": 5,
      "jaime": 0,
      "commentaires": null,
@@ -765,7 +795,7 @@
     },
     {
      "date": "2026-11-05T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/1562875678977214/",
+     "lien": "https://www.facebook.com/reel/1562875678977214",
      "vues": 265,
      "jaime": 1,
      "commentaires": null,
@@ -775,8 +805,8 @@
     }
    ],
    "totaux": {
-    "publications": 24,
-    "vues": 3575,
+    "publications": 26,
+    "vues": 4100,
     "jaime": 2,
     "commentaires": 0,
     "partages": 0
@@ -791,6 +821,26 @@
    "abonnes": 0,
    "detail": true,
    "publications": [
+    {
+     "date": "2026-11-30T18:30:00.000Z",
+     "lien": "https://www.facebook.com/reel/1462510492664995",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 27,
+     "sujet": "Olive oil"
+    },
+    {
+     "date": "2026-11-29T18:30:00.000Z",
+     "lien": "https://www.facebook.com/reel/975652862017117",
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "num": 26,
+     "sujet": "Fiber"
+    },
     {
      "date": "2026-11-28T18:30:00Z",
      "lien": "https://www.facebook.com/reel/2204109253478620",
@@ -993,9 +1043,9 @@
     },
     {
      "date": "2026-11-08T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/2103407973625530/",
+     "lien": "https://www.facebook.com/reel/2103407973625530",
      "vues": 321,
-     "jaime": 0,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
      "num": 1,
@@ -1003,9 +1053,9 @@
     },
     {
      "date": "2026-11-07T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/1953586652283954/",
+     "lien": "https://www.facebook.com/reel/1953586652283954",
      "vues": 2,
-     "jaime": 0,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
      "num": 13,
@@ -1013,9 +1063,9 @@
     },
     {
      "date": "2026-11-06T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/2485714275256253/",
+     "lien": "https://www.facebook.com/reel/2485714275256253",
      "vues": 3,
-     "jaime": 0,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
      "num": 12,
@@ -1023,9 +1073,9 @@
     },
     {
      "date": "2026-11-05T18:30:00Z",
-     "lien": "https://www.facebook.com/reel/2224056648488695/",
+     "lien": "https://www.facebook.com/reel/2224056648488695",
      "vues": 209,
-     "jaime": 1,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
      "num": 2,
@@ -1033,9 +1083,9 @@
     }
    ],
    "totaux": {
-    "publications": 24,
+    "publications": 26,
     "vues": 1372,
-    "jaime": 1,
+    "jaime": 0,
     "commentaires": 0,
     "partages": 0
    }
@@ -1050,10 +1100,30 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-30T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgYDbUlhxPx/",
+     "vues": 107,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 27,
+     "sujet": "Huile d'olive"
+    },
+    {
+     "date": "2026-11-29T18:30:00Z",
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgVepDPhES4/",
+     "vues": 117,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "num": 26,
+     "sujet": "Fibres"
+    },
+    {
      "date": "2026-11-28T18:30:00Z",
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgS5vWQhdLv/",
-     "vues": 83,
-     "jaime": 0,
+     "vues": 134,
+     "jaime": 3,
      "commentaires": 0,
      "partages": null,
      "num": 25,
@@ -1291,9 +1361,9 @@
     }
    ],
    "totaux": {
-    "publications": 24,
-    "vues": 3549,
-    "jaime": 14,
+    "publications": 26,
+    "vues": 3824,
+    "jaime": 17,
     "commentaires": 0,
     "partages": 0
    }
@@ -1308,9 +1378,29 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-30T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgYDbjbkkP2/",
+     "vues": 93,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 27,
+     "sujet": "Olive oil"
+    },
+    {
+     "date": "2026-11-29T18:30:00Z",
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgVejVVkXzb/",
+     "vues": 107,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "num": 26,
+     "sujet": "Fiber"
+    },
+    {
      "date": "2026-11-28T18:30:00Z",
      "lien": "https://www.instagram.com/luminavitae.health/reel/DgS5xA7DrRV/",
-     "vues": 67,
+     "vues": 76,
      "jaime": 0,
      "commentaires": 0,
      "partages": null,
@@ -1539,9 +1629,9 @@
     }
    ],
    "totaux": {
-    "publications": 23,
-    "vues": 2436,
-    "jaime": 8,
+    "publications": 25,
+    "vues": 2645,
+    "jaime": 10,
     "commentaires": 0,
     "partages": 0
    }
@@ -1559,7 +1649,7 @@
      "date": "2026-11-01T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2116960966357201391",
      "type": "thread",
-     "texte": "Tu n'as pas besoin de        p",
+     "texte": "Tu n'as pas besoin de 10 000 pas par jou",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -1568,11 +1658,45 @@
      "sujet": "10 000 pas"
     },
     {
+     "date": "2026-11-30T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2127470216032702527",
+     "type": "court",
+     "texte": "1 minute à fond dans une séance de 10 mi",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "1 minute à fond dans une séance de 10 mi"
+    },
+    {
+     "date": "2026-11-29T18:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2127107827600961674",
+     "type": "court",
+     "texte": "Force : +174 % en 8 semaines.  Chez 10 r",
+     "vues": 1,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Force : +174 % en 8 semaines.  Chez 10 r"
+    },
+    {
+     "date": "2026-11-29T11:30:00.000Z",
+     "lien": "https://x.com/LumiereVitale/status/2127002135942328454",
+     "type": "video",
+     "texte": "Près de 26 000 adultes ont pris de la vi",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 9,
+     "sujet": "Vitamine D"
+    },
+    {
      "date": "2026-11-28T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2126745440720679235",
      "type": "thread",
-     "texte": "       adultes.       UI de vi",
-     "vues": 0,
+     "texte": "25 871 adultes. 2 000 UI de vitamine D p",
+     "vues": 6,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1583,18 +1707,18 @@
      "date": "2026-11-27T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2126383050665685482",
      "type": "court",
-     "texte": "Plus de   heures assis par jou",
+     "texte": "Plus de 8 heures assis par jour.  Sur pl",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Plus de   heures assis par jou"
+     "sujet": "Plus de 8 heures assis par jour.  Sur pl"
     },
     {
      "date": "2026-11-27T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2126277360152432925",
      "type": "video",
-     "texte": "Ta prise de sang peut afficher",
+     "texte": "Ta prise de sang peut afficher un magnés",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -1606,8 +1730,8 @@
      "date": "2026-11-26T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2126020666147398118",
      "type": "thread",
-     "texte": "Ta prise de sang peut afficher",
-     "vues": 2,
+     "texte": "Ta prise de sang peut afficher « magnési",
+     "vues": 6,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1618,42 +1742,41 @@
      "date": "2026-11-25T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2125658277132353565",
      "type": "court",
-     "texte": "Contre la tension  la chaise c",
+     "texte": "Contre la tension, la chaise contre un m",
      "vues": 2,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Contre la tension  la chaise c"
+     "sujet": "Contre la tension, la chaise contre un m"
     },
     {
      "date": "2026-11-24T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2125295888864055505",
      "type": "court",
-     "texte": "Ta balance ne dit pas où est t",
-     "vues": 0,
+     "texte": "Ta balance ne dit pas où est ta graisse.",
+     "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Ta balance ne dit pas où est t"
+     "sujet": "Ta balance ne dit pas où est ta graisse."
     },
     {
      "date": "2026-11-24T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2125190190473920943",
-     "type": "video",
-     "texte": "Ton café de    heures peut enc",
+     "type": "court",
+     "texte": "Ton café de 16 heures peut encore raccou",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "num": 7,
-     "sujet": "Café et horaire"
+     "sujet": "Ton café de 16 heures peut encore raccou"
     },
     {
      "date": "2026-11-23T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2124933501174645156",
      "type": "thread",
-     "texte": "Ton café de    h peut encore r",
-     "vues": 3,
+     "texte": "Ton café de 16 h peut encore raccourcir ",
+     "vues": 5,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1664,51 +1787,52 @@
      "date": "2026-11-22T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2124571111161467192",
      "type": "court",
-     "texte": "  litre de cola par jour penda",
+     "texte": "1 litre de cola par jour pendant 6 mois.",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "  litre de cola par jour penda"
+     "sujet": "1 litre de cola par jour pendant 6 mois."
     },
     {
      "date": "2026-11-21T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2124208723560431977",
      "type": "court",
-     "texte": "  adulte sur   dans le monde a",
+     "texte": "1 adulte sur 4 dans le monde a un foie g",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "  adulte sur   dans le monde a"
+     "sujet": "1 adulte sur 4 dans le monde a un foie g"
     },
     {
      "date": "2026-11-20T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2123846338626666628",
      "type": "court",
-     "texte": "Un œuf de plus par jour  et to",
+     "texte": "Un œuf de plus par jour, et ton risque c",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Un œuf de plus par jour  et to"
+     "sujet": "Un œuf de plus par jour, et ton risque c"
     },
     {
      "date": "2026-11-20T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2123740639032680720",
-     "type": "court",
-     "texte": "Une seule nuit de   heures suf",
+     "type": "video",
+     "texte": "Une seule nuit de 4 heures suffit à déré",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Une seule nuit de   heures suf"
+     "num": 6,
+     "sujet": "Sommeil court et glycémie"
     },
     {
      "date": "2026-11-19T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2123483949821493319",
      "type": "thread",
-     "texte": "Une seule nuit de   heures suf",
+     "texte": "Une seule nuit de 4 heures suffit à déré",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -1720,29 +1844,30 @@
      "date": "2026-11-18T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2123121559824900364",
      "type": "court",
-     "texte": "Moins de gras pour protéger so",
+     "texte": "Moins de gras pour protéger son cœur ?  ",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Moins de gras pour protéger so"
+     "sujet": "Moins de gras pour protéger son cœur ?  "
     },
     {
      "date": "2026-11-18T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2123015869181927666",
-     "type": "court",
-     "texte": "Ton meilleur organe anti-diabè",
+     "type": "video",
+     "texte": "Ton meilleur organe anti-diabète, ce n'e",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Ton meilleur organe anti-diabè"
+     "num": 5,
+     "sujet": "Le muscle, un organe"
     },
     {
      "date": "2026-11-17T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2122759174388084853",
      "type": "thread",
-     "texte": "Ton meilleur organe anti-diabè",
+     "texte": "Ton meilleur organe anti-diabète n'est p",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -1754,40 +1879,41 @@
      "date": "2026-11-16T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2122396784366415970",
      "type": "court",
-     "texte": "   à    g de fibres par jour.",
+     "texte": "25 à 29 g de fibres par jour.  C'est la ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "   à    g de fibres par jour."
+     "sujet": "25 à 29 g de fibres par jour.  C'est la "
     },
     {
      "date": "2026-11-15T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2122034396177846611",
      "type": "court",
-     "texte": "Jusqu'à ≈  portions d'aliments",
+     "texte": "Jusqu'à ≈6 portions d'aliments fermentés",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Jusqu'à ≈  portions d'aliments"
+     "sujet": "Jusqu'à ≈6 portions d'aliments fermentés"
     },
     {
      "date": "2026-11-15T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2121928699692085249",
-     "type": "court",
-     "texte": "Même menu  même sucre  même se",
+     "type": "video",
+     "texte": "Même menu, même sucre, même sel : avec d",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Même menu  même sucre  même se"
+     "num": 4,
+     "sujet": "Ultra-transformés"
     },
     {
      "date": "2026-11-14T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2121672008681578661",
      "type": "thread",
-     "texte": "Mêmes calories servies. Même s",
+     "texte": "Mêmes calories servies. Même sucre, sel ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -1799,51 +1925,52 @@
      "date": "2026-11-13T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2121309623475126637",
      "type": "court",
-     "texte": "  respirations par minute.",
+     "texte": "6 respirations par minute.  C'est le ryt",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "  respirations par minute."
+     "sujet": "6 respirations par minute.  C'est le ryt"
     },
     {
      "date": "2026-11-12T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2120947235219272113",
      "type": "court",
-     "texte": "    minutes de nature par sema",
+     "texte": "120 minutes de nature par semaine.  Chez",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "    minutes de nature par sema"
+     "sujet": "120 minutes de nature par semaine.  Chez"
     },
     {
      "date": "2026-11-11T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2120584847592677548",
      "type": "court",
-     "texte": "Eau froide = stress = cortisol",
+     "texte": "Eau froide = stress = cortisol ? Pas vra",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Eau froide = stress = cortisol"
+     "sujet": "Eau froide = stress = cortisol ? Pas vra"
     },
     {
      "date": "2026-11-11T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2120479151614525615",
-     "type": "court",
-     "texte": "À poids égal  l'huître contien",
+     "type": "video",
+     "texte": "À poids égal, l'huître contient plus de ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "À poids égal  l'huître contien"
+     "num": 3,
+     "sujet": "Zinc et huîtres"
     },
     {
      "date": "2026-11-10T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2120222459202802004",
      "type": "thread",
-     "texte": "L'huître creuse contient plus ",
+     "texte": "L'huître creuse contient plus de 16 fois",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -1855,62 +1982,63 @@
      "date": "2026-11-09T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2119860069773001200",
      "type": "court",
-     "texte": "      hommes finlandais suivis",
+     "texte": "2 315 hommes finlandais suivis ≈21 ans. ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "      hommes finlandais suivis"
+     "sujet": "2 315 hommes finlandais suivis ≈21 ans. "
     },
     {
      "date": "2026-11-08T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2119497683211620613",
      "type": "court",
-     "texte": "« Un verre de vin par jour  c'",
+     "texte": "« Un verre de vin par jour, c'est bon po",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "« Un verre de vin par jour  c'"
+     "sujet": "« Un verre de vin par jour, c'est bon po"
     },
     {
      "date": "2026-11-07T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2119135293903396893",
      "type": "court",
-     "texte": "Un peu de vinaigre avec du pai",
+     "texte": "Un peu de vinaigre avec du pain blanc.  ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Un peu de vinaigre avec du pai"
+     "sujet": "Un peu de vinaigre avec du pain blanc.  "
     },
     {
      "date": "2026-11-06T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2118772907161858311",
      "type": "court",
-     "texte": "Légumes et viande d'abord  pai",
+     "texte": "Légumes et viande d'abord, pain ensuite.",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Légumes et viande d'abord  pai"
+     "sujet": "Légumes et viande d'abord, pain ensuite."
     },
     {
      "date": "2026-11-06T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2118667208918208529",
-     "type": "court",
-     "texte": "Marcher    minutes après chaqu",
+     "type": "video",
+     "texte": "Marcher 10 minutes après chaque repas ba",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Marcher    minutes après chaqu"
+     "num": 2,
+     "sujet": "Marcher après manger"
     },
     {
      "date": "2026-11-05T18:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2118410517387849802",
      "type": "thread",
-     "texte": "Marcher    minutes après chaqu",
+     "texte": "Marcher 10 minutes après chaque repas fa",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -1921,18 +2049,19 @@
     {
      "date": "2026-11-03T11:30:00.000Z",
      "lien": "https://x.com/LumiereVitale/status/2117580049650205061",
-     "type": "court",
-     "texte": "Arrête de viser        pas par",
+     "type": "video",
+     "texte": "Arrête de viser 10 000 pas par jour : ce",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Arrête de viser        pas par"
+     "num": 1,
+     "sujet": "10 000 pas"
     }
    ],
    "totaux": {
-    "publications": 33,
-    "vues": 9,
+    "publications": 36,
+    "vues": 23,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -1948,11 +2077,45 @@
    "detail": true,
    "publications": [
     {
+     "date": "2026-11-30T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2127470214837321735",
+     "type": "court",
+     "texte": "1 minute all-out in a 10-minute session.",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "1 minute all-out in a 10-minute session."
+    },
+    {
+     "date": "2026-11-29T18:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2127107828645011833",
+     "type": "court",
+     "texte": "Strength: +174% in 8 weeks.  In 10 nursi",
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "sujet": "Strength: +174% in 8 weeks.  In 10 nursi"
+    },
+    {
+     "date": "2026-11-29T11:30:00.000Z",
+     "lien": "https://x.com/luminavitae_/status/2127002135103692861",
+     "type": "video",
+     "texte": "Nearly 26,000 adults took vitamin D for ",
+     "vues": 3,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "num": 9,
+     "sujet": "Vitamin D"
+    },
+    {
      "date": "2026-11-28T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2126745441756946641",
      "type": "thread",
-     "texte": "       adults.       IU of vit",
-     "vues": 1,
+     "texte": "25,871 adults. 2,000 IU of vitamin D a d",
+     "vues": 5,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1963,19 +2126,19 @@
      "date": "2026-11-27T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2126383052377280835",
      "type": "court",
-     "texte": "More than   hours sitting a da",
+     "texte": "More than 8 hours sitting a day.  Among ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "More than   hours sitting a da"
+     "sujet": "More than 8 hours sitting a day.  Among "
     },
     {
      "date": "2026-11-27T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2126277356503323029",
      "type": "video",
-     "texte": "Your blood test can say magnes",
-     "vues": 1,
+     "texte": "Your blood test can say magnesium normal",
+     "vues": 3,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1986,8 +2149,8 @@
      "date": "2026-11-26T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2126020665736130859",
      "type": "thread",
-     "texte": "Your blood test can say \"magne",
-     "vues": 7,
+     "texte": "Your blood test can say \"magnesium norma",
+     "vues": 8,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -1998,30 +2161,30 @@
      "date": "2026-11-25T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2125658274976465011",
      "type": "court",
-     "texte": "For blood pressure  the wall s",
-     "vues": 0,
+     "texte": "For blood pressure, the wall sit beats r",
+     "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "For blood pressure  the wall s"
+     "sujet": "For blood pressure, the wall sit beats r"
     },
     {
      "date": "2026-11-24T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2125295889854169555",
      "type": "court",
-     "texte": "Your scale can't tell where yo",
-     "vues": 5,
+     "texte": "Your scale can't tell where your fat is.",
+     "vues": 10,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Your scale can't tell where yo"
+     "sujet": "Your scale can't tell where your fat is."
     },
     {
      "date": "2026-11-24T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2125190195813261732",
      "type": "video",
-     "texte": "Your   p.m. coffee can still c",
-     "vues": 2,
+     "texte": "Your 4 p.m. coffee can still cut your ni",
+     "vues": 5,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -2032,8 +2195,8 @@
      "date": "2026-11-23T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2124933501237752256",
      "type": "thread",
-     "texte": "Your   p.m. coffee can still c",
-     "vues": 10,
+     "texte": "Your 4 p.m. coffee can still cut your ni",
+     "vues": 17,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -2044,40 +2207,40 @@
      "date": "2026-11-22T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2124571112562721017",
      "type": "court",
-     "texte": "  liter of cola a day for   mo",
+     "texte": "1 liter of cola a day for 6 months.  Liv",
      "vues": 2,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "  liter of cola a day for   mo"
+     "sujet": "1 liter of cola a day for 6 months.  Liv"
     },
     {
      "date": "2026-11-21T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2124208723380011369",
      "type": "court",
-     "texte": "  in   adults worldwide has a ",
+     "texte": "1 in 4 adults worldwide has a fatty live",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "  in   adults worldwide has a "
+     "sujet": "1 in 4 adults worldwide has a fatty live"
     },
     {
      "date": "2026-11-20T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2123846336743375021",
      "type": "court",
-     "texte": "One more egg a day  and your c",
+     "texte": "One more egg a day, and your cardiovascu",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "One more egg a day  and your c"
+     "sujet": "One more egg a day, and your cardiovascu"
     },
     {
      "date": "2026-11-20T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2123740643528769541",
      "type": "video",
-     "texte": "A single  -hour night is enoug",
+     "texte": "A single 4-hour night is enough to throw",
      "vues": 3,
      "jaime": 0,
      "commentaires": 0,
@@ -2089,7 +2252,7 @@
      "date": "2026-11-19T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2123483947653099966",
      "type": "thread",
-     "texte": "A single  -hour night is enoug",
+     "texte": "A single 4-hour night is enough to throw",
      "vues": 18,
      "jaime": 0,
      "commentaires": 0,
@@ -2101,18 +2264,18 @@
      "date": "2026-11-18T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2123121562538643877",
      "type": "court",
-     "texte": "Eat less fat to protect your h",
+     "texte": "Eat less fat to protect your heart?  PRE",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Eat less fat to protect your h"
+     "sujet": "Eat less fat to protect your heart?  PRE"
     },
     {
      "date": "2026-11-18T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2123015864433664386",
      "type": "video",
-     "texte": "Your best anti-diabetes organ ",
+     "texte": "Your best anti-diabetes organ isn't your",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -2124,7 +2287,7 @@
      "date": "2026-11-17T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2122759172466835730",
      "type": "thread",
-     "texte": "Your best anti-diabetes organ ",
+     "texte": "Your best anti-diabetes organ isn't your",
      "vues": 14,
      "jaime": 0,
      "commentaires": 0,
@@ -2136,29 +2299,29 @@
      "date": "2026-11-16T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2122396786048598096",
      "type": "court",
-     "texte": "   to    g of fiber a day.",
+     "texte": "25 to 29 g of fiber a day.  That's the i",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "   to    g of fiber a day."
+     "sujet": "25 to 29 g of fiber a day.  That's the i"
     },
     {
      "date": "2026-11-15T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2122034398111617510",
      "type": "court",
-     "texte": "Up to ≈  servings of fermented",
+     "texte": "Up to ≈6 servings of fermented foods a d",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Up to ≈  servings of fermented"
+     "sujet": "Up to ≈6 servings of fermented foods a d"
     },
     {
      "date": "2026-11-15T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2121928704238694553",
      "type": "video",
-     "texte": "Same menu  same sugar  same sa",
+     "texte": "Same menu, same sugar, same salt: on ult",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
@@ -2170,7 +2333,7 @@
      "date": "2026-11-14T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2121672010694852759",
      "type": "thread",
-     "texte": "Same calories served. Same sug",
+     "texte": "Same calories served. Same sugar, salt a",
      "vues": 8,
      "jaime": 0,
      "commentaires": 0,
@@ -2182,40 +2345,40 @@
      "date": "2026-11-13T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2121309620346241416",
      "type": "court",
-     "texte": "  breaths per minute.",
+     "texte": "6 breaths per minute.  That's the pace t",
      "vues": 3,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "  breaths per minute."
+     "sujet": "6 breaths per minute.  That's the pace t"
     },
     {
      "date": "2026-11-12T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2120947234649117014",
      "type": "court",
-     "texte": "    minutes in nature per week",
+     "texte": "120 minutes in nature per week.  In 19,8",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "    minutes in nature per week"
+     "sujet": "120 minutes in nature per week.  In 19,8"
     },
     {
      "date": "2026-11-11T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2120584844686332096",
      "type": "court",
-     "texte": "Cold water = stress = cortisol",
+     "texte": "Cold water = stress = cortisol? Not real",
      "vues": 1,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Cold water = stress = cortisol"
+     "sujet": "Cold water = stress = cortisol? Not real"
     },
     {
      "date": "2026-11-11T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2120479148552679758",
      "type": "video",
-     "texte": "Gram for gram  oysters have mo",
+     "texte": "Gram for gram, oysters have more than 16",
      "vues": 11,
      "jaime": 0,
      "commentaires": 0,
@@ -2227,7 +2390,7 @@
      "date": "2026-11-10T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2120222457886031923",
      "type": "thread",
-     "texte": "Pacific oysters have more than",
+     "texte": "Pacific oysters have more than 16 times ",
      "vues": 14,
      "jaime": 0,
      "commentaires": 0,
@@ -2239,51 +2402,51 @@
      "date": "2026-11-09T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2119860071903678884",
      "type": "court",
-     "texte": "      Finnish men followed for",
+     "texte": "2,315 Finnish men followed for ≈21 years",
      "vues": 6,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "      Finnish men followed for"
+     "sujet": "2,315 Finnish men followed for ≈21 years"
     },
     {
      "date": "2026-11-08T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2119497681135698139",
      "type": "court",
-     "texte": "\"A glass of wine a day is good",
+     "texte": "\"A glass of wine a day is good for your ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "\"A glass of wine a day is good"
+     "sujet": "\"A glass of wine a day is good for your "
     },
     {
      "date": "2026-11-07T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2119135296520421860",
      "type": "court",
-     "texte": "A little vinegar with white br",
+     "texte": "A little vinegar with white bread.  In 1",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "A little vinegar with white br"
+     "sujet": "A little vinegar with white bread.  In 1"
     },
     {
      "date": "2026-11-06T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2118772905492230342",
      "type": "court",
-     "texte": "Vegetables and protein first  ",
+     "texte": "Vegetables and protein first, bread last",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
-     "sujet": "Vegetables and protein first  "
+     "sujet": "Vegetables and protein first, bread last"
     },
     {
      "date": "2026-11-06T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2118667212437463399",
      "type": "video",
-     "texte": "Walking    minutes after each ",
+     "texte": "Walking 10 minutes after each meal beats",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -2295,7 +2458,7 @@
      "date": "2026-11-05T18:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2118410520948515023",
      "type": "thread",
-     "texte": "Walking    minutes after each ",
+     "texte": "Walking 10 minutes after each meal does ",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -2307,7 +2470,7 @@
      "date": "2026-11-03T11:30:00.000Z",
      "lien": "https://x.com/luminavitae_/status/2117580046802284610",
      "type": "video",
-     "texte": "       steps a day? That numbe",
+     "texte": "10,000 steps a day? That number comes fr",
      "vues": 0,
      "jaime": 0,
      "commentaires": 0,
@@ -2317,8 +2480,8 @@
     }
    ],
    "totaux": {
-    "publications": 32,
-    "vues": 111,
+    "publications": 35,
+    "vues": 137,
     "jaime": 0,
     "commentaires": 0,
     "partages": 0
@@ -2326,6 +2489,89 @@
   }
  ],
  "videos": [
+  {
+   "num": 27,
+   "sujet": {
+    "fr": "Huile d'olive",
+    "en": "Olive oil"
+   },
+   "date": "2026-11-30",
+   "cellules": {
+    "facebook-fr": {
+     "vues": 255,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1165070269203030"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/1462510492664995"
+    },
+    "instagram-fr": {
+     "vues": 107,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgYDbUlhxPx/"
+    },
+    "instagram-en": {
+     "vues": 93,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgYDbjbkkP2/"
+    }
+   }
+  },
+  {
+   "num": 26,
+   "sujet": {
+    "fr": "Fibres",
+    "en": "Fiber"
+   },
+   "date": "2026-11-29",
+   "cellules": {
+    "tiktok-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://www.tiktok.com/@ledadventure/video/7704737609246887190"
+    },
+    "facebook-fr": {
+     "vues": 265,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/2184114385649607"
+    },
+    "facebook-en": {
+     "vues": 0,
+     "jaime": null,
+     "commentaires": null,
+     "partages": null,
+     "lien": "https://www.facebook.com/reel/975652862017117"
+    },
+    "instagram-fr": {
+     "vues": 117,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgVepDPhES4/"
+    },
+    "instagram-en": {
+     "vues": 107,
+     "jaime": 1,
+     "commentaires": 0,
+     "partages": null,
+     "lien": "https://www.instagram.com/luminavitae.health/reel/DgVejVVkXzb/"
+    }
+   }
+  },
   {
    "num": 25,
    "sujet": {
@@ -2349,7 +2595,7 @@
      "lien": "https://www.tiktok.com/@luminavitae.health/video/7704759538712399126"
     },
     "facebook-fr": {
-     "vues": 346,
+     "vues": 350,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -2363,14 +2609,14 @@
      "lien": "https://www.facebook.com/reel/2204109253478620"
     },
     "instagram-fr": {
-     "vues": 83,
-     "jaime": 0,
+     "vues": 134,
+     "jaime": 3,
      "commentaires": 0,
      "partages": null,
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/DgS5vWQhdLv/"
     },
     "instagram-en": {
-     "vues": 67,
+     "vues": 76,
      "jaime": 0,
      "commentaires": 0,
      "partages": null,
@@ -2488,21 +2734,21 @@
      "lien": "https://x.com/LumiereVitale/status/2126277360152432925"
     },
     "xthread-fr": {
-     "vues": 2,
+     "vues": 6,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/LumiereVitale/status/2126020666147398118"
     },
     "xvideo-en": {
-     "vues": 1,
+     "vues": 3,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/luminavitae_/status/2126277356503323029"
     },
     "xthread-en": {
-     "vues": 7,
+     "vues": 8,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -2533,7 +2779,7 @@
      "lien": "https://www.tiktok.com/@luminavitae.health/video/7704758621820783894"
     },
     "facebook-fr": {
-     "vues": 198,
+     "vues": 199,
      "jaime": null,
      "commentaires": null,
      "partages": null,
@@ -2623,7 +2869,7 @@
    "date": "2026-11-23",
    "cellules": {
     "tiktok-fr": {
-     "vues": 67,
+     "vues": 68,
      "jaime": 3,
      "commentaires": 0,
      "partages": 0,
@@ -2664,29 +2910,22 @@
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/DgGBzYvjhnC/"
     },
-    "xvideo-fr": {
-     "vues": 0,
-     "jaime": 0,
-     "commentaires": 0,
-     "partages": 0,
-     "lien": "https://x.com/LumiereVitale/status/2125190190473920943"
-    },
     "xthread-fr": {
-     "vues": 3,
+     "vues": 5,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/LumiereVitale/status/2124933501174645156"
     },
     "xvideo-en": {
-     "vues": 2,
+     "vues": 5,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/luminavitae_/status/2125190195813261732"
     },
     "xthread-en": {
-     "vues": 10,
+     "vues": 17,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -2900,6 +3139,13 @@
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/Df7us4_ii-T/"
     },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2123740639032680720"
+    },
     "xthread-fr": {
      "vues": 0,
      "jaime": 0,
@@ -3024,6 +3270,13 @@
      "commentaires": 0,
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/Df2lF_gExLG/"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2123015869181927666"
     },
     "xthread-fr": {
      "vues": 0,
@@ -3195,6 +3448,13 @@
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/Dfu2rZcD1Yg/"
     },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2121928699692085249"
+    },
     "xthread-fr": {
      "vues": 0,
      "jaime": 0,
@@ -3320,15 +3580,29 @@
      "partages": null,
      "lien": "https://www.instagram.com/luminavitae.health/reel/DfptE6NFAUw/"
     },
-    "xthread-fr": {
+    "xvideo-fr": {
      "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2127002135942328454"
+    },
+    "xthread-fr": {
+     "vues": 6,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/LumiereVitale/status/2126745440720679235"
     },
+    "xvideo-en": {
+     "vues": 3,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/luminavitae_/status/2127002135103692861"
+    },
     "xthread-en": {
-     "vues": 1,
+     "vues": 5,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -3397,7 +3671,7 @@
    "date": "2026-11-10",
    "cellules": {
     "tiktok-fr": {
-     "vues": 89,
+     "vues": 90,
      "jaime": 0,
      "commentaires": 0,
      "partages": 0,
@@ -3430,6 +3704,13 @@
      "commentaires": 0,
      "partages": null,
      "lien": "https://www.instagram.com/lumierevitale.sante/reel/DfkjeiIiuVt/"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2120479151614525615"
     },
     "xthread-fr": {
      "vues": 0,
@@ -3533,14 +3814,14 @@
      "jaime": 0,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/1639162277991688/"
+     "lien": "https://www.facebook.com/reel/1639162277991688"
     },
     "facebook-en": {
      "vues": 321,
-     "jaime": 0,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/2103407973625530/"
+     "lien": "https://www.facebook.com/reel/2103407973625530"
     },
     "instagram-fr": {
      "vues": 158,
@@ -3562,6 +3843,13 @@
      "commentaires": 0,
      "partages": 0,
      "lien": "https://x.com/LumiereVitale/status/2116960966357201391"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2117580049650205061"
     },
     "xvideo-en": {
      "vues": 0,
@@ -3599,14 +3887,14 @@
      "jaime": 1,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/28119581957718602/"
+     "lien": "https://www.facebook.com/reel/28119581957718602"
     },
     "facebook-en": {
      "vues": 2,
-     "jaime": 0,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/1953586652283954/"
+     "lien": "https://www.facebook.com/reel/1953586652283954"
     },
     "instagram-fr": {
      "vues": 138,
@@ -3651,14 +3939,14 @@
      "jaime": 0,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/1786462109244868/"
+     "lien": "https://www.facebook.com/reel/1786462109244868"
     },
     "facebook-en": {
      "vues": 3,
-     "jaime": 0,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/2485714275256253/"
+     "lien": "https://www.facebook.com/reel/2485714275256253"
     },
     "instagram-fr": {
      "vues": 112,
@@ -3703,14 +3991,14 @@
      "jaime": 1,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/1562875678977214/"
+     "lien": "https://www.facebook.com/reel/1562875678977214"
     },
     "facebook-en": {
      "vues": 209,
-     "jaime": 1,
+     "jaime": null,
      "commentaires": null,
      "partages": null,
-     "lien": "https://www.facebook.com/reel/2224056648488695/"
+     "lien": "https://www.facebook.com/reel/2224056648488695"
     },
     "instagram-fr": {
      "vues": 122,
@@ -3725,6 +4013,13 @@
      "commentaires": 0,
      "partages": 0,
      "lien": "https://www.instagram.com/luminavitae.health/reel/DfXrgEGDye1/"
+    },
+    "xvideo-fr": {
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0,
+     "partages": 0,
+     "lien": "https://x.com/LumiereVitale/status/2118667208918208529"
     },
     "xthread-fr": {
      "vues": 0,
@@ -4223,6 +4518,59 @@
     "x-en": {
      "abonnes": 3,
      "vues": 111,
+     "jaime": 0,
+     "commentaires": 0
+    }
+   }
+  },
+  {
+   "date": "2026-12-01",
+   "comptes": {
+    "tiktok-fr": {
+     "abonnes": 0,
+     "vues": 1605,
+     "jaime": 52,
+     "commentaires": 0
+    },
+    "tiktok-en": {
+     "abonnes": 0,
+     "vues": 0,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "facebook-fr": {
+     "abonnes": 0,
+     "vues": 4100,
+     "jaime": 2,
+     "commentaires": 0
+    },
+    "facebook-en": {
+     "abonnes": 0,
+     "vues": 1372,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "instagram-fr": {
+     "abonnes": 5,
+     "vues": 3824,
+     "jaime": 17,
+     "commentaires": 0
+    },
+    "instagram-en": {
+     "abonnes": 1,
+     "vues": 2645,
+     "jaime": 10,
+     "commentaires": 0
+    },
+    "x-fr": {
+     "abonnes": 0,
+     "vues": 23,
+     "jaime": 0,
+     "commentaires": 0
+    },
+    "x-en": {
+     "abonnes": 3,
+     "vues": 137,
      "jaime": 0,
      "commentaires": 0
     }
